@@ -13,6 +13,7 @@ import androidx.navigation.compose.composable
 import androidx.navigation.compose.rememberNavController
 import com.pemmob.refahasanah.ui.screen.BasicInfoScreen
 import com.pemmob.refahasanah.ui.screen.HubungiKamiScreen
+import com.pemmob.refahasanah.ui.screen.DaftarProductScreen
 import com.pemmob.refahasanah.ui.theme.JualanTheme
 
 class MainActivity : ComponentActivity() {
@@ -34,8 +35,12 @@ class MainActivity : ComponentActivity() {
 
                     NavHost(
                         navController = navController,
-                        startDestination = "basic_info"
+                        startDestination = "daftar_produk"
                     ) {
+
+                        composable(route = "daftar_produk") {
+                            DaftarProductScreen()
+                        }
 
                         composable(route = "basic_info") {
                             BasicInfoScreen(
